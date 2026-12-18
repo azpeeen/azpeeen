@@ -57,7 +57,24 @@ Currently focused on improving backend architecture, learning React, Next.js and
 
 <table>
 <tr>
-<td width="50%">
+<td>
+
+### 🌌 NEO Radar
+Near-Earth object visualization engine using NASA/JPL data, orbital mechanics and 3D web rendering. 41k+ objects, real physics (RK4 N-body + Kepler), 20 moons, comets with dual tails.
+
+<img src="assets/neo-radar.gif" width="100%" alt="NEO Radar running in the browser"/>
+
+**Stack:** JavaScript · Three.js · WebGL · APIs · Data Visualization
+
+[Live](https://neoradar.space) · [Repository](https://github.com/azpeeen/NEO-Radar)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%">
 
 ### 🏋️ GymBros
 AI-powered full stack gym platform with student/admin areas, workout flows, payments, notifications, QR code equipment flows and responsive interfaces.
@@ -67,19 +84,7 @@ AI-powered full stack gym platform with student/admin areas, workout flows, paym
 [Live Demo](https://gymbros.app.br/)
 
 </td>
-<td width="50%">
-
-### 🌌 NEO Radar
-Near-Earth object visualization engine using NASA/JPL data, orbital mechanics and 3D web rendering. 41k+ objects, real physics (RK4 N-body + Kepler), 20 moons, comets with dual tails.
-
-**Stack:** JavaScript · Three.js · WebGL · APIs · Data Visualization
-
-[Live](https://neoradar.space) · [Repository](https://github.com/azpeeen/NEO-Radar)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
+<td width="33%">
 
 ### 🚀 Inova
 Marketing and technology agency focused on landing pages, automation, digital products and AI-powered solutions for businesses.
@@ -89,7 +94,7 @@ Marketing and technology agency focused on landing pages, automation, digital pr
 [Live Website](https://mistyrose-wolf-180150.hostingersite.com/)
 
 </td>
-<td width="50%">
+<td width="33%">
 
 ### 🧠 Theory of Everything (TOE)
 Computational physics project designed as an interactive lab for simulating and visualizing complex physical systems, from orbital mechanics to spacetime and energy phenomena.
@@ -138,7 +143,7 @@ Computational physics project designed as an interactive lab for simulating and 
 
 ## Background
 
-Currently enrolled in an Integrated Technical High School Program in Internet Informatics at ITB Brasílio Flores de Azevedo.
+Graduated from the Integrated Technical High School Program in Internet Informatics at ITB Brasílio Flores de Azevedo.
 
 The program combines regular high school education with technical training in:
 - Web development
